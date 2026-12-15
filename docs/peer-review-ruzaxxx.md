@@ -18,3 +18,8 @@ Date: 2026-12-16
 
 \- Add a section that explains how to contribute through pull requests.
 
+
+\## Summary
+
+The repository is a good starting point. A short contributing guide would make it clearer for newcomers.
+
